@@ -1,0 +1,21 @@
+
+E-COMMERCE SALES ANALYSIS REPORT
+
+Objective:
+To analyze sales data using Python and visualization.
+
+Data Cleaning:
+Removed missing values from dataset.
+
+Analysis:
+- Sales by category
+- Monthly sales trend
+- Sales distribution
+
+Insights:
+- Electronics category has highest sales
+- Sales vary across months
+- Few categories generate majority revenue
+
+Conclusion:
+Visualization helps understand business trends clearly.
